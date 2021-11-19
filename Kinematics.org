@@ -1,0 +1,4 @@
+* Average Speed
+** Parameters
++ distance
++ time
